@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  background: radial-gradient(1200px 600px at 70% -10%, #10233a 0%, transparent 60%), #070b12;
+  color: #dbe6f3;
+  font-feature-settings: 'ss01', 'cv01';
+}
+
+::selection {
+  background: #1b6f94;
+  color: #fff;
+}
+
+.panel {
+  @apply rounded-xl border border-ink-700 bg-ink-850/80 shadow-panel;
+}
+
+.panel-head {
+  @apply flex flex-wrap items-baseline justify-between gap-2 border-b border-ink-700 px-4 py-3;
+}
+
+.label {
+  @apply text-[11px] uppercase tracking-[0.14em] text-slate-400;
+}
+
+.mono {
+  @apply font-mono tabular-nums;
+}
+
+.btn {
+  @apply rounded-md border border-ink-600 bg-ink-800 px-3 py-1.5 text-sm text-slate-200 transition hover:border-accent-dim hover:text-white;
+}
+
+.btn-active {
+  @apply border-accent-dim bg-accent/10 text-white;
+}
+
+select,
+input[type='text'] {
+  @apply rounded-md border border-ink-600 bg-ink-900 px-2 py-1.5 text-sm text-slate-100 outline-none focus:border-accent-dim;
+}
+
+table.grid td,
+table.grid th {
+  @apply border-b border-ink-750 px-2 py-1.5;
+}
+
+.scroll-thin::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.scroll-thin::-webkit-scrollbar-thumb {
+  background: #2a3a52;
+  border-radius: 8px;
+}
+
+.leaflet-container {
+  background: #0b111b;
+  font: inherit;
+}

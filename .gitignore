@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.multitool/
+data/reanalysis/
+data/gfs/
+data/__pycache__/
+*.nc
+*.grb2
+.DS_Store
