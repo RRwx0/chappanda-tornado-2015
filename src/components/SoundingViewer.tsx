@@ -249,7 +249,7 @@ export function SoundingViewer({ compact = false }: { compact?: boolean }) {
 
       {data && !compact && (
         <div className="grid gap-4">
-          <Panel title="Skew-T log-P" right={<span className="text-[11px] text-slate-500">проекция: поворот изотерм 45°</span>}>
+          <Panel title="Skew-T log-P" right={<span className="text-[11px] text-slate-500">наклон изотерм 1:1,5</span>}>
             <SkewT
               temp={data.temp}
               dew={data.dew}
